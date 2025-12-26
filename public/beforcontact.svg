@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="1358"
+   height="695"
+   viewBox="0 0 1358 695"
+   sodipodi:docname="beforcontact.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect4"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,27,0,1 @ F,0,0,1,0,27,0,1 @ F,0,0,1,0,27,0,1 @ F,0,0,1,0,27,0,1 @ F,0,0,1,0,27,0,1 @ F,0,0,1,0,27,0,1"
+       radius="27"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.55245896"
+     inkscape:cx="427.18105"
+     inkscape:cy="377.4036"
+     inkscape:window-width="1366"
+     inkscape:window-height="745"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1">
+    <path
+       id="rect3"
+       style="fill:#004737;fill-opacity:1;stroke-width:0.998563"
+       d="M 1107.0156,5.1191406 H 32.119141 A 27,27 135 0 0 5.1191406,32.119141 V 662.19531 a 27,27 45 0 0 27.0000004,27 H 1324.6016 a 27,27 135 0 0 27,-27 V 108.91602 a 27,27 45 0 0 -27,-27.000004 l -163.586,0 a 27,27 45 0 1 -27,-27 V 32.119141 a 27,27 45 0 0 -27,-27.0000004 z"
+       inkscape:path-effect="#path-effect4"
+       inkscape:original-d="M 1134.0156,5.1191406 H 5.1191406 V 689.19531 H 1351.6016 V 81.916016 h -217.586 z"
+       transform="translate(1.8100892,1.8100892)" />
+  </g>
+</svg>
