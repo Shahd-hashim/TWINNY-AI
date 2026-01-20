@@ -78,7 +78,7 @@ const SignIn = () => {
                   </div>
 
                   <div>
-                    <p className="text-[#004737] font-semibold leading-tight">Twinnify</p>
+                    <p className="text-[#004737] font-semibold leading-tight">twinny.ai</p>
                     
                   </div>
                 </div>          </Link>

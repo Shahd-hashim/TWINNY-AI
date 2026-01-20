@@ -5,7 +5,9 @@ import { useEffect, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { User as SupabaseUser } from "@supabase/supabase-js";
 import { useToast } from "@/hooks/use-toast";
-import { TwinnifyLogo } from "@/components/TwinnifyLogo";
+import twinnyLogo from "@/assets/Twinny-logo.png";
+
+// import { twinny.ai.AILogo } from "@/components/twinny.ai.AILogo";
 import { motion } from "framer-motion";
 
 
@@ -135,29 +137,20 @@ export function Navbar() {
             }}
           >
             {/* LEFT SIDE */}
-            <div className="flex items-center gap-20">
-              {/* Logo */}
-              <Link
+                          <div className="flex items-center gap-14 mt-6">
+                {/* Logo */}
+                <Link
                   to="/"
                   className={`flex items-center gap-2 hover:opacity-80 transition-opacity ${
                     mounted ? "animate-drop-down stagger-1" : "opacity-0"
                   }`}
                 >
-                  <div className="flex items-center gap-2 mb-4">
-                    <div className="grid grid-cols-3 gap-0.5">
-                      <div className="w-3.5 h-3.5 bg-[#003e34]"></div>
-                      <div className="w-3.5 h-3.5 bg-[#003e34]"></div>
-                      <div className="w-3.5 h-3.5 bg-[#003e34]"></div>
-                      <div className="w-3.5 h-3.5 bg-[#ffffffff]"></div>
-                      <div className="w-3.5 h-3.5 bg-[#003e34]"></div>
-                      <div className="w-3.5 h-3.5 bg-transparent"></div>
-                    </div>
-                    <span className="text-2xl font-bold text-[#003e34] tracking-tight -ml-4 mt-4 font-[Inter]">
-                      winnify
-                    </span>
-                  </div>
+    <img
+    src={twinnyLogo}
+    alt="Twinny"
+    className="h-7 w-auto"
+  />
                 </Link>
-
               {/* Links */}
               <div className="hidden md:flex items-center">
                 <motion.div whileHover="hover" className="inline-block">
@@ -247,7 +240,7 @@ export function Navbar() {
                   About
                 </Link>
                 <div className="h-px bg-gray-100 my-2"></div>
-                <Link
+                {/* <Link
                   to="/demo"
                   onClick={() => setMobileMenuOpen(false)}
                 >
@@ -255,7 +248,7 @@ export function Navbar() {
                     <Calendar className="w-4 h-4 mr-2" />
                     Book a Demo
                   </Button>
-                </Link>
+                </Link> */}
                 {user ? (
                   <Button 
                     onClick={() => {
@@ -307,7 +300,7 @@ export function Navbar() {
               }}
             >
               {/* LEFT SIDE */}
-              <div className="flex items-center gap-20 mt-6">
+              <div className="flex items-center gap-14 mt-8">
                 {/* Logo */}
                 <Link
                   to="/"
@@ -315,19 +308,11 @@ export function Navbar() {
                     mounted ? "animate-drop-down stagger-1" : "opacity-0"
                   }`}
                 >
-                  <div className="flex items-center gap-2 mb-4">
-                    <div className="grid grid-cols-3 gap-0.5">
-                      <div className="w-3.5 h-3.5 bg-[#003e34]"></div>
-                      <div className="w-3.5 h-3.5 bg-[#003e34]"></div>
-                      <div className="w-3.5 h-3.5 bg-[#003e34]"></div>
-                      <div className="w-3.5 h-3.5 bg-[#ffffffff]"></div>
-                      <div className="w-3.5 h-3.5 bg-[#003e34]"></div>
-                      <div className="w-3.5 h-3.5 bg-transparent"></div>
-                    </div>
-                    <span className="text-2xl font-bold text-[#003e34] tracking-tight -ml-4 mt-4 font-[Inter]">
-                      winnify
-                    </span>
-                  </div>
+    <img
+    src={twinnyLogo}
+    alt="Twinny"
+    className="h-7 w-auto"
+  />
                 </Link>
 
                 {/* Links */}
@@ -336,7 +321,7 @@ export function Navbar() {
                     <Link
                       to="/About"
                       className={`relative text-base font-medium text-[#003e34] hover:text-[#003e34] transition-colors ${
-                        mounted ? "animate-drop-down stagger-2" : "opacity-0"
+                      mounted ? "animate-drop-down stagger-4" : "opacity-0"
                       }`}
                     >
                       About

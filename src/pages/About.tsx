@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   const [mounted, setMounted] = useState(false);
@@ -12,7 +13,7 @@ const Navbar = () => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <div className={`text-2xl font-bold text-[#004737] ${mounted ? "animate-fade-in" : "opacity-0"}`}>
-            Twinnify
+            twinny
           </div>
           <div className="flex items-center gap-8">
             <a
@@ -81,7 +82,7 @@ const About = () => {
             style={{ animationDelay: "0ms" }}
           >
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-[#004737]">
-              About Twinnify
+              About twinny
             </h1>
             <div className="w-24 h-1 bg-gradient-to-r from-[#5FFFC1] to-[#5FFFC1]/50 mx-auto rounded-full" />
           </div>
@@ -94,7 +95,7 @@ const About = () => {
               style={{ animationDelay: "150ms" }}
             >
               <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
-                Twinnify is a next-generation AI platform designed to create a precise digital extension of every user, capturing their communication style, preferences, and decision-making patterns. By combining advanced language modeling, behavioral analytics, and enterprise-grade data security, Twinnify empowers individuals and organizations to automate communication, streamline workflows, and amplify productivity at scale.
+                twinny is a next-generation AI platform designed to create a precise digital extension of every user, capturing their communication style, preferences, and decision-making patterns. By combining advanced language modeling, behavioral analytics, and enterprise-grade data security, twinny empowers individuals and organizations to automate communication, streamline workflows, and amplify productivity at scale.
               </p>
             </div>
 
@@ -107,7 +108,7 @@ const About = () => {
                 Our Mission
               </h2>
               <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
-                Our mission is to make intelligent support personal. We believe AI should adapt to people, not the other way around. Twinnify delivers tailored assistance that feels intuitive, consistent, and uniquely yours, transforming how teams manage tasks, emails, documentation, and day-to-day operations.
+                Our mission is to make intelligent support personal. We believe AI should adapt to people, not the other way around. twinny delivers tailored assistance that feels intuitive, consistent, and uniquely yours, transforming how teams manage tasks, emails, documentation, and day-to-day operations.
               </p>
             </div>
 
@@ -120,17 +121,19 @@ const About = () => {
                 Built for the Future
               </h2>
               <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
-                Built with modern architecture, strict privacy standards, and continuous learning capabilities, Twinnify is shaping a future where everyone has a trusted digital twin working by their side.
+                Built with modern architecture, strict privacy standards, and continuous learning capabilities, twinny is shaping a future where everyone has a trusted digital twin working by their side.
               </p>
             </div>
           </div>
 
           {/* CTA Section */}
           <div className="mt-16 text-center animate-fade-in" style={{ animationDelay: "600ms" }}>
-            <button className="px-8 py-4 bg-[#5FFFC1] hover:bg-[#4de6ad] text-[#004737] font-bold text-lg rounded-lg transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-lg hover:shadow-xl">
-              Get Started with Twinnify
-            </button>
-          </div>
+            <Link to="/signup"> {/* ضع المسار الصحيح هنا */}
+    <button className="px-8 py-4 bg-[#5FFFC1] hover:bg-[#4de6ad] text-[#004737] font-bold text-lg rounded-lg transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-lg hover:shadow-xl">
+      Get Started with twinny
+    </button>
+  </Link>
+</div>
         </div>
       </main>
 

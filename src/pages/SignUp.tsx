@@ -152,9 +152,21 @@ const SignUp = () => {
           className="mx-auto w-full max-w-sm lg:max-w-md"
         >
           <Link to="/">
-            <TwinnifyLogo size="lg" className="mb-8" />
-          </Link>
+<div className="flex items-center gap-3">
+                  <div className="grid grid-cols-3 gap-0.5">
+                    <div className="w-2.5 h-2.5 bg-emerald-300 rounded-[2px]" />
+                    <div className="w-2.5 h-2.5 bg-emerald-300 rounded-[2px]" />
+                    <div className="w-2.5 h-2.5 bg-emerald-300 rounded-[2px]" />
+                    <div className="w-2.5 h-2.5 bg-white/20 rounded-[2px]" />
+                    <div className="w-2.5 h-2.5 bg-emerald-300 rounded-[2px]" />
+                    <div className="w-2.5 h-2.5 bg-transparent rounded-[2px]" />
+                  </div>
 
+                  <div>
+                    <p className="text-[#004737] font-semibold leading-tight">twinny.ai</p>
+                    
+                  </div>
+                </div>          </Link>
           <h1 className="font-display text-3xl font-bold mb-2 text-[#004737]">
             Create your account
           </h1>

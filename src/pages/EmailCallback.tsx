@@ -13,7 +13,8 @@ const EmailCallback = () => {
   useEffect(() => {
     const handleCallback = async () => {
       const code = searchParams.get("code");
-      const state = searchParams.get("state"); // Contains provider name
+const state =
+  searchParams.get("state") || localStorage.getItem("email_oauth_provider");
       const error = searchParams.get("error");
 
       if (error) {
@@ -44,7 +45,7 @@ const EmailCallback = () => {
           throw new Error("Please sign in first");
         }
 
-        const redirectUri = `${window.location.origin}/email-callback`;
+const redirectUri = `${window.location.origin}/oauth/callback`;
         
         const response = await fetch(
           `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/email-oauth`,

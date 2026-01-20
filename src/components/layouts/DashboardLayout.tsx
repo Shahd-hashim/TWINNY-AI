@@ -1,6 +1,11 @@
 import { ReactNode, useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion } from "framer-motion";
+import { useAuth } from "@/hooks/useAuth";
+import { useNavigate } from "react-router-dom";
+import TwinnyLogo from "@/assets/Twinny-logo.png";
+
+
 import {
   LayoutDashboard,
   MessageSquare,
@@ -47,8 +52,12 @@ export const DashboardLayout = ({
   const [mounted, setMounted] = useState(false);
   const [hoveredItem, setHoveredItem] = useState<string | null>(null);
   const location = useLocation();
+  // داخل الـ component
+const { signOut } = useAuth();
+const navigate = useNavigate();
 
   useEffect(() => setMounted(true), []);
+  
 
   useEffect(() => {
     document.body.style.overflow = sidebarOpen ? "hidden" : "auto";
@@ -85,46 +94,24 @@ export const DashboardLayout = ({
             transition={{ duration: 0.5, delay: 0.1 }}
             className="mb-12"
           >
-            <Link
-              to="/"
-              className={`flex items-center gap-2 hover:opacity-80 transition-opacity ${
-                mounted ? "animate-drop-down stagger-1" : "opacity-0"
-              }`}
-            >
-              <div className="flex items-center gap-2">
-                <motion.div
-                  whileHover={{ scale: 1.05 }}
-                  transition={{ duration: 0.2 }}
-                  className="grid grid-cols-3 gap-0.5"
-                >
-                  {[
-                    "#003e34",
-                    "#003e34",
-                    "#003e34",
-                    "#ffffffff",
-                    "#003e34",
-                    "transparent",
-                  ].map((color, index) => (
-                    <motion.div
-                      key={index}
-                      initial={{ opacity: 0, scale: 0 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      transition={{ delay: 0.1 + index * 0.1 }}
-                      className="w-3.5 h-3.5"
-                      style={{ backgroundColor: color }}
-                    />
-                  ))}
-                </motion.div>
-                <motion.span
-                  initial={{ opacity: 0, x: -10 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: 0.7 }}
-                  className="text-2xl font-bold text-[#003e34] tracking-tight -ml-4 mt-4 font-[Inter]"
-                >
-                  winnify
-                </motion.span>
-              </div>
-            </Link>
+<Link
+  to="/"
+  className={`flex items-center gap-2 hover:opacity-80 transition-opacity ${
+    mounted ? "animate-drop-down stagger-1" : "opacity-0"
+  }`}
+>
+  <motion.img
+    src={TwinnyLogo}
+    alt="Twinny.ai Logo"
+    className="h-9 sm:h-10 md:h-6 w-auto object-contain"
+    initial={{ opacity: 0, scale: 0.9 }}
+    animate={{ opacity: 1, scale: 1 }}
+    transition={{ duration: 0.4 }}
+    whileHover={{ scale: 1.05 }}
+  />
+</Link>
+
+
 
             <motion.p
               initial={{ opacity: 0 }}
@@ -228,26 +215,22 @@ export const DashboardLayout = ({
             })}
           </nav>
 
-          {/* Sign out */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1.1 }}
-            className="mt-6"
-          >
-            <motion.button
-              whileHover={{ x: 5 }}
-              whileTap={{ scale: 0.95 }}
-              className="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium text-[#003e34]/80 hover:text-[#003e34] hover:bg-[#003e34]/5 w-full group transition-all duration-300"
-              type="button"
-            >
-              <motion.div whileHover={{ rotate: 180 }} transition={{ duration: 0.4 }}>
-                <LogOut className="h-5 w-5 text-[#003e34]/60 group-hover:text-[#003e34]" />
-              </motion.div>
-              <span className="font-medium">Sign Out</span>
-            </motion.button>
+         <motion.button
+  whileHover={{ x: 5 }}
+  whileTap={{ scale: 0.95 }}
+  className="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium text-[#003e34]/80 hover:text-[#003e34] hover:bg-[#003e34]/5 w-full group transition-all duration-300"
+  type="button"
+  onClick={async () => {
+    await signOut();
+    navigate("/signin"); // إعادة التوجيه لصفحة تسجيل الدخول
+  }}
+>
+  <motion.div whileHover={{ rotate: 180 }} transition={{ duration: 0.4 }}>
+    <LogOut className="h-5 w-5 text-[#003e34]/60 group-hover:text-[#003e34]" />
+  </motion.div>
+  <span className="font-medium">Sign Out</span>
+</motion.button>
           </motion.div>
-        </motion.div>
       </aside>
 
       {/* MAIN */}

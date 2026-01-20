@@ -1,5 +1,6 @@
 import { Upload, Brain, MessageCircle, CheckCircle } from "lucide-react";
 import { motion } from "framer-motion";
+import { useNavigate } from "react-router-dom";
 
 /**
  * HowItWorks Component - Staggered Layout
@@ -52,8 +53,9 @@ const steps: Step[] = [
 ];
 
 export  function HowItWorksSection() {
+  const navigate = useNavigate();
   return (
-    <section className="relative py-12 overflow-hidden">
+    <section id="how-it-works" className="relative py-12 overflow-hidden">
       {/* Background gradient - light ethereal */}
       <div 
         className="absolute inset-0" 
@@ -88,7 +90,7 @@ export  function HowItWorksSection() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3 tracking-tight">
-            How Twinnify Works
+            How twinny.ai Works
           </h2>
           <p className="text-base md:text-lg text-gray-700 max-w-2xl mx-auto leading-relaxed">
             Creating your digital twin is simple. Follow these four steps to get started.
@@ -151,6 +153,8 @@ export  function HowItWorksSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.6 }}
           className="mt-12 text-center"
+              onClick={() => navigate("/signup")} // هنا تضبط المسار الصحيح
+
         >
           <motion.button 
             whileHover={{ scale: 1.05 }}

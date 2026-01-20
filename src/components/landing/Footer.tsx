@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-
+import twinnyLogo from "@/assets/Twinny-logo.png";
 export  function Footer() {
   return (
     <footer
@@ -18,22 +18,18 @@ export  function Footer() {
         <div className="lg:pr-10">
 
           {/* Logo - Responsive positioning */}
-          <div className="flex items-center gap-2 mb-6 sm:mb-8 md:ml-0 lg:ml-16">
-            <div className="grid grid-cols-3 gap-0.5">
-              <div className="w-3 h-3 sm:w-3.5 sm:h-3.5 bg-[#003e34]"></div>
-              <div className="w-3 h-3 sm:w-3.5 sm:h-3.5 bg-[#003e34]"></div>
-              <div className="w-3 h-3 sm:w-3.5 sm:h-3.5 bg-[#003e34]"></div>
-              <div className="w-3 h-3 sm:w-3.5 sm:h-3.5 bg-[#ffffffff]"></div>
-              <div className="w-3 h-3 sm:w-3.5 sm:h-3.5 bg-[#003e34]"></div>
-              <div className="w-3 h-3 sm:w-3.5 sm:h-3.5 bg-transparent"></div>
-            </div>
-            <span className="text-xl sm:text-2xl font-bold text-[#003e34] tracking-tight -ml-3 sm:-ml-4 mt-3 sm:mt-4 font-[Inter]">
-              winnify
-            </span>
+          <div className="flex items-center gap-4 mb-6 sm:mb-8 md:ml-0 lg:ml-20">
+ <img
+    src={twinnyLogo}
+    alt="Twinny"
+    className="h-7 w-auto"
+  />
           </div>
+     
+<br />
 
           {/* Title - Responsive text */}
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-[#004434] leading-snug mb-6 sm:mb-8 max-w-md md:pl-0 lg:pl-16">
+          <h2 className="text-xl sm:text-3xl md:text-4xl font-semibold text-[#004434] leading-snug mb-6 sm:mb-8 max-w-md md:pl-0 lg:pl-16">
             Subscribe to our newsletter
             to stay in touch with our
             latest news
@@ -85,7 +81,7 @@ export  function Footer() {
           {/* Button - Responsive */}
           <Link to="/demo">
             <button className="bg-[#004434] text-white px-5 sm:px-6 md:px-7 py-2.5 sm:py-3 rounded-full flex items-center gap-2 mb-10 sm:mb-14 shadow-md text-sm sm:text-base hover:bg-[#00695c] transition-colors">
-              <span>📅</span> Book a Demo
+         Book a Demo
             </button>
           </Link>
 

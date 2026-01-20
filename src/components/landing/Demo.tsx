@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { PremiumDemoVideo } from "./DemoVideo";
 
 const container = {
   hidden: { opacity: 0 },
@@ -38,7 +39,7 @@ export function Demo() {
         </motion.p>
 
         {/* Logos */}
-        <motion.div
+        {/* <motion.div
           variants={container}
           className="flex flex-wrap items-center justify-center gap-8 sm:gap-10 md:gap-12 lg:gap-16 mb-16 sm:mb-20 md:mb-24"
         >
@@ -68,7 +69,7 @@ export function Demo() {
               )}
             </motion.div>
           ))}
-        </motion.div>
+        </motion.div> */}
 
         {/* Badge */}
         <motion.div
@@ -87,7 +88,7 @@ export function Demo() {
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-[68px] font-normal mb-3 leading-[1.2] sm:leading-[1.1]">
             <span className="text-[#004d40]">The </span>
-            <span className="text-[#5FFFC1]">Twinnify</span>
+            <span className="text-[#5FFFC1]">twinny</span>
             <sup className="text-[#4db6ac] text-sm sm:text-base md:text-lg lg:text-[20px]">
               ®
             </sup>
@@ -98,10 +99,12 @@ export function Demo() {
           </h2>
 
           <p className="text-xs sm:text-sm md:text-[14px] text-gray-400 max-w-2xl mx-auto leading-relaxed px-4">
-            Twinnify creates an AI-powered digital twin that learns your personality,
+            twinny creates an AI-powered digital twin that learns your personality,
             writing style, and preferences. Automate your communication workflow while
             maintaining your authentic voice.
           </p>
+ <PremiumDemoVideo />
+
         </motion.div>
       </motion.div>
     </section>

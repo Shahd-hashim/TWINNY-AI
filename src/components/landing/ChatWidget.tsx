@@ -1,6 +1,7 @@
 import React, { useMemo, useRef, useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { supabase } from "@/integrations/supabase/client";
+import twinnyLogo from "@/assets/chat-logo.png";
 
 type Tab = "home" | "messages" | "help";
 type Role = "user" | "assistant";
@@ -25,7 +26,7 @@ export function ChatWidget() {
       id: "welcome",
       role: "assistant",
       content:
-        "Welcome to Twinnify 👋 Ask me anything about Digital Twins, automations, approvals, integrations, or pricing.",
+        "Welcome to twinny 👋 Ask me anything about Digital Twins, automations, approvals, integrations, or pricing.",
     },
   ]);
 
@@ -45,7 +46,7 @@ export function ChatWidget() {
     () => [
       {
         title: "Send us a message",
-        desc: "Ask anything about Twinnify in seconds",
+        desc: "Ask anything about twinny in seconds",
         onClick: () => setShowChat(true),
       },
       {
@@ -137,7 +138,7 @@ export function ChatWidget() {
   };
 
   return (
-    <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50">
+    <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 pr-4">
       <AnimatePresence>
         {isOpen && (
           <motion.div
@@ -173,14 +174,14 @@ export function ChatWidget() {
                       <div className="w-2.5 h-2.5 bg-emerald-300 rounded-[2px]" />
                       <div className="w-2.5 h-2.5 bg-emerald-300 rounded-[2px]" />
                       <div className="w-2.5 h-2.5 bg-emerald-300 rounded-[2px]" />
-                      <div className="w-2.5 h-2.5 bg-white/20 rounded-[2px]" />
+                      <div className="w-2.5 h-2.5 bg-transparent rounded-[2px]" />
                       <div className="w-2.5 h-2.5 bg-emerald-300 rounded-[2px]" />
                       <div className="w-2.5 h-2.5 bg-transparent rounded-[2px]" />
                     </div>
 
                     <div className="min-w-0">
                       <p className="text-white font-semibold leading-tight truncate">
-                        Twinnify
+                        twinny
                       </p>
                       <p className="text-emerald-100/80 text-xs leading-tight truncate">
                         AI persona • Automations • You stay in control
@@ -249,7 +250,7 @@ export function ChatWidget() {
 
                         <div className="text-center">
                           <p className="text-white font-semibold text-sm leading-tight">
-                            Twinnify Assistant
+                            twinny Assistant
                           </p>
                           <p className="text-emerald-100/80 text-xs leading-tight">
                             Landing helper
@@ -317,7 +318,7 @@ export function ChatWidget() {
                             value={message}
                             onChange={(e) => setMessage(e.target.value)}
                             onKeyDown={onKeyDown}
-                            placeholder="Ask about Twinnify…"
+                            placeholder="Ask about twinny…"
                             className="w-full px-3 py-3 text-sm focus:outline-none"
                           />
 
@@ -339,7 +340,7 @@ export function ChatWidget() {
                         </div>
 
                         <div className="px-4 pb-3 text-[11px] text-gray-500">
-                          Tip: ask “How does Twinnify stay in my voice?” or “Do I approve emails before sending?”
+                          Tip: ask “How does twinny stay in my voice?” or “Do I approve emails before sending?”
                         </div>
                       </div>
                     </motion.div>

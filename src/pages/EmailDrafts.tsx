@@ -295,48 +295,50 @@ const [emailStyle, setEmailStyle] = useState<{
   };
 
   const connectEmail = async (provider: "gmail" | "outlook") => {
-    if (!session) return;
-    
-    setIsConnecting(true);
-    try {
-      const redirectUri = `${window.location.origin}/email-callback`;
-      
-      const response = await fetch(
-        `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/email-oauth`,
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Authorization: `Bearer ${session.access_token}`,
-          },
-          body: JSON.stringify({
-            action: "get-auth-url",
-            provider,
-            redirectUri,
-          }),
-        }
-      );
+  if (!session) return;
 
-      const data = await response.json();
-      
-      if (!response.ok) {
-        throw new Error(data.error || "Failed to get auth URL");
+  setIsConnecting(true);
+  try {
+const redirectUri = `${window.location.origin}/oauth/callback`;
+
+    // خزّني provider احتياطي
+    localStorage.setItem("email_oauth_provider", provider);
+
+    const response = await fetch(
+      `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/email-oauth`,
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${session.access_token}`,
+        },
+        body: JSON.stringify({
+          action: "get-auth-url",
+          provider,
+          redirectUri,
+        }),
       }
+    );
 
-      const authUrl = new URL(data.authUrl);
-      authUrl.searchParams.set("state", provider);
-      
-      window.location.href = authUrl.toString();
-    } catch (err) {
-      console.error("Connect error:", err);
-      toast({
-        title: "Connection Failed",
-        description: err instanceof Error ? err.message : "Unknown error",
-        variant: "destructive",
-      });
-      setIsConnecting(false);
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.error || "Failed to get auth URL");
     }
-  };
+
+    // ✅ مهم: متعدليش authUrl ولا state
+    window.location.href = data.authUrl;
+  } catch (err) {
+    console.error("Connect error:", err);
+    toast({
+      title: "Connection Failed",
+      description: err instanceof Error ? err.message : "Unknown error",
+      variant: "destructive",
+    });
+    setIsConnecting(false);
+  }
+};
+
 
   const fetchEmails = async (provider: string) => {
     if (!session) return;

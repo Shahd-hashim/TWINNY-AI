@@ -63,7 +63,7 @@ export  function WhyChooseTwinnify() {
         transition={{ duration: 0.6, delay: 0.5 }}
         className="text-[#5FFFC1] inline-block"
       >
-        Twinnify?
+        Twinny?
       </motion.span>
     </motion.h2>
 
