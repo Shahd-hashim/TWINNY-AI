@@ -4,6 +4,10 @@
 
 ---
 
+![image alt](https://github.com/Shahd-hashem/Twinnify-project/blob/0c8d42003559ae52f0e661d8505214580459156d/Image.png)
+
+---
+
 ## Overview
 
 **TWINNY.AI** is an AI-powered Digital Twin platform designed to create a personalized AI counterpart that mirrors how a user communicates, reasons, and makes decisions. Unlike traditional AI assistants that generate generic responses, Twinnify learns directly from real user behavior to produce outputs that reflect the user’s authentic voice and decision-making style.
