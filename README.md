@@ -163,9 +163,9 @@ TWINNY.AI is developed by a multidisciplinary team of Second-year university stu
 
 For inquiries, collaboration, or feedback:
 
-**Project:** TWINNY.AI - YOUR DIGITAL TWIN PLATFORM
-**Team Lead:** Mostafa Abdelhamed
-**Email:** twinnyai20@gmail.com
+* **Project:** TWINNY.AI - YOUR DIGITAL TWIN PLATFORM
+* **Team Lead:** Mostafa Abdelhamed
+* **Email:** twinnyai20@gmail.com
 
 ---
 
