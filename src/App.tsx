@@ -16,7 +16,8 @@ import EmailDrafts from "./pages/EmailDrafts";
 import EmailCallback from "./pages/EmailCallback";
 import Settings from "./pages/Settings";
 import NotFound from "./pages/NotFound";
-
+import CalendarPage from "./pages/CalendarPage";
+import Analytics from "@/pages/Analytics";
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -39,6 +40,10 @@ const App = () => (
             <Route path="/oauth/callback" element={<EmailCallback />} />
             <Route path="/settings" element={<Settings />} />
             <Route path="*" element={<NotFound />} />
+            <Route path="/calendar" element={<CalendarPage/>} />
+            <Route path="/analytics" element={<Analytics />} />
+
+
           </Routes>
         </HashRouter>
       </TooltipProvider>

@@ -58,7 +58,6 @@ const Chat = () => {
         .maybeSingle();
 
       if (persona) setPersonaProfile(persona);
-<<<<<<< HEAD
 const { data: existingChat, error } = await supabase
   .from("chats")
   .select("id")
@@ -71,16 +70,6 @@ if (error) {
   console.error("Fetch chat error:", error);
 }
         
-=======
-
-      const { data: existingChat } = await supabase
-        .from("chats")
-        .select("id")
-        .eq("user_id", user.id)
-        .order("created_at", { ascending: false })
-        .limit(1)
-        .maybeSingle();
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
 
       if (existingChat) {
         setChatId(existingChat.id);
@@ -108,11 +97,7 @@ if (error) {
           .from("chats")
           .insert({ user_id: user.id, title: "New Chat" })
           .select()
-<<<<<<< HEAD
 .maybeSingle();
-=======
-          .single();
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
 
         if (newChat) {
           setChatId(newChat.id);
@@ -120,10 +105,7 @@ if (error) {
         }
       }
     };
-<<<<<<< HEAD
     
-=======
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
 
     loadData();
     // eslint-disable-next-line react-hooks/exhaustive-deps

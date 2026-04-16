@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 // import { useEffect, useState } from "react";
 // import { useNavigate, useSearchParams } from "react-router-dom";
 // import { supabase } from "@/integrations/supabase/client";
@@ -102,8 +101,6 @@
 // };
 
 // export default EmailCallback;
-=======
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
 import { useEffect, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
@@ -119,7 +116,6 @@ const EmailCallback = () => {
   useEffect(() => {
     const handleCallback = async () => {
       const code = searchParams.get("code");
-<<<<<<< HEAD
       const stateFromUrl = searchParams.get("state");
       const storedProvider = localStorage.getItem("oauth_provider") || localStorage.getItem("email_oauth_provider");
       const state = stateFromUrl || storedProvider;
@@ -127,37 +123,16 @@ const EmailCallback = () => {
 
       if (error) {
         toast({ title: "Connection Failed", description: error, variant: "destructive" });
-=======
-const state =
-  searchParams.get("state") || localStorage.getItem("email_oauth_provider");
-      const error = searchParams.get("error");
-
-      if (error) {
-        toast({
-          title: "Connection Failed",
-          description: error,
-          variant: "destructive",
-        });
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
         navigate("/email-drafts");
         return;
       }
 
       if (!code || !state) {
-<<<<<<< HEAD
         toast({ title: "Invalid Callback", description: "Missing authorization code or state", variant: "destructive" });
-=======
-        toast({
-          title: "Invalid Callback",
-          description: "Missing authorization code or state",
-          variant: "destructive",
-        });
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
         navigate("/email-drafts");
         return;
       }
 
-<<<<<<< HEAD
       const isCalendar = state === "calendar";
 
       try {
@@ -171,20 +146,6 @@ const state =
 
         const response = await fetch(
           `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/${functionName}`,
-=======
-      try {
-        setStatus("Exchanging authorization code...");
-        
-        const { data: { session } } = await supabase.auth.getSession();
-        if (!session) {
-          throw new Error("Please sign in first");
-        }
-
-const redirectUri = `${window.location.origin}/oauth/callback`;
-        
-        const response = await fetch(
-          `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/email-oauth`,
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
           {
             method: "POST",
             headers: {
@@ -193,11 +154,7 @@ const redirectUri = `${window.location.origin}/oauth/callback`;
             },
             body: JSON.stringify({
               action: "exchange-code",
-<<<<<<< HEAD
               provider: isCalendar ? "google" : state,
-=======
-              provider: state,
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
               code,
               redirectUri,
             }),
@@ -205,7 +162,6 @@ const redirectUri = `${window.location.origin}/oauth/callback`;
         );
 
         const data = await response.json();
-<<<<<<< HEAD
 
         if (!response.ok) {
           throw new Error(data.error || "Failed to connect account");
@@ -222,19 +178,6 @@ const redirectUri = `${window.location.origin}/oauth/callback`;
 
         navigate(isCalendar ? "/calendar" : "/email-drafts");
 
-=======
-        
-        if (!response.ok) {
-          throw new Error(data.error || "Failed to connect email account");
-        }
-
-        toast({
-          title: "Email Connected!",
-          description: `Successfully connected ${data.email}`,
-        });
-        
-        navigate("/email-drafts");
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
       } catch (err) {
         console.error("Callback error:", err);
         toast({
@@ -242,11 +185,7 @@ const redirectUri = `${window.location.origin}/oauth/callback`;
           description: err instanceof Error ? err.message : "Unknown error",
           variant: "destructive",
         });
-<<<<<<< HEAD
         navigate(isCalendar ? "/calendar" : "/email-drafts");
-=======
-        navigate("/email-drafts");
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
       }
     };
 
@@ -263,8 +202,4 @@ const redirectUri = `${window.location.origin}/oauth/callback`;
   );
 };
 
-<<<<<<< HEAD
 export default EmailCallback;
-=======
-export default EmailCallback;
->>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
