@@ -19,7 +19,7 @@ const SignUp = () => {
   const { toast } = useToast();
   const { signUp, user } = useAuth();
 
-  
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
