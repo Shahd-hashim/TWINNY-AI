@@ -9,6 +9,7 @@ import { CTASection } from "@/components/landing/CTASection";
 import { Footer } from "@/components/landing/Footer";
 import { useEffect, useState } from "react";
 
+
 const Index = () => {
   const [showNavbar, setShowNavbar] = useState(false);
 

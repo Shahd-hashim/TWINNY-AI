@@ -8,7 +8,6 @@ import { Label } from "@/components/ui/label";
 import { TwinnifyLogo } from "@/components/TwinnifyLogo";
 import { useToast } from "@/hooks/use-toast";
 import { useAuth } from "@/hooks/useAuth";
-
 const SignUp = () => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");

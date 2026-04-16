@@ -6,6 +6,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAdmin } from "@/hooks/useAdmin";
 import { Navigate } from "react-router-dom";
 
+
 interface UserData {
   id: string;
   user_id: string;

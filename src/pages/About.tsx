@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 const Navbar = () => {
   const [mounted, setMounted] = useState(false);
 
+  
   useEffect(() => {
     setMounted(true);
   }, []);

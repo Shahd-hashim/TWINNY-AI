@@ -773,6 +773,7 @@ const redirectUri = `${window.location.origin}/oauth/callback`;
                   <path fill="#FBBC05" d="M5.277 14.268A7.12 7.12 0 0 1 4.909 12c0-.782.125-1.533.357-2.235L1.24 6.65A11.934 11.934 0 0 0 0 12c0 1.92.445 3.73 1.237 5.335l4.04-3.067Z" />
                 </svg>
               )}
+              
               <div className="text-left">
                 <div className="font-medium">Connect Gmail</div>
                 <div className="text-xs text-gray-600">Read-only access to fetch emails</div>

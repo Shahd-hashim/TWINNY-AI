@@ -8,7 +8,6 @@ import {
   Sparkles,
   ArrowRight
 } from "lucide-react";
-
 interface Stats {
   messagesCount: number;
   pendingApprovals: number;
