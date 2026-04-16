@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TWINNY.AI</title>
+
+    <meta
+      name="description"
+      content="TWINNY.AI creates an advanced AI-powered persona that mirrors your personality, decision-making style, and goals."
+    />
+    <meta name="author" content="Twinny" />
+    <meta
+      name="keywords"
+      content="AI, digital twin, personal AI, productivity, automation, email assistant"
+    />
+
+    <link rel="canonical" href="https://twinny-ai.rf.gd/" />
+
+    <!-- ✅ Open Graph (WhatsApp / Facebook Preview) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="TWINNY.AI" />
+    <meta
+      property="og:description"
+      content="TWINNY.AI creates an advanced AI-powered persona that mirrors your personality, decision-making style, and goals."
+    />
+    <meta property="og:url" content="https://twinny-ai.rf.gd/" />
+
+    <!-- ✅ OG IMAGE (WhatsApp uses this) -->
+    <meta
+      property="og:image"
+      content="https://twinny-ai.rf.gd/social-cover.png?v=12"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="https://twinny-ai.rf.gd/social-cover.png?v=12"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- ✅ Twitter Preview -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TWINNY.AI" />
+    <meta
+      name="twitter:description"
+      content="TWINNY.AI creates an advanced AI-powered persona that mirrors your personality, decision-making style, and goals."
+    />
+    <meta
+      name="twitter:image"
+      content="https://twinny-ai.rf.gd/social-cover.png?v=12"
+    />
+
+    <!-- ✅ Favicon -->
+    <link rel="icon" type="image/png" href="/Twinny-logo.png?v=12" />
+  </head>
+
+  <body class="bg-[#004737] dark:bg-[#004737]">
+    <!-- ✅ OAuth bridge for HashRouter -->
+    <script>
+      (function () {
+        if (window.location.pathname === "/oauth/callback") {
+          window.location.replace("/#/oauth/callback" + window.location.search);
+        }
+      })();
+    </script>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

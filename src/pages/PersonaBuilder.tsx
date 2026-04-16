@@ -191,7 +191,11 @@ const PersonaBuilder = () => {
 
   return (
     <DashboardLayout>
+<<<<<<< HEAD
 <div className="max-w-3xl mx-auto px-2 sm:px-0">
+=======
+      <div className="max-w-3xl mx-auto">
+>>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -201,9 +205,13 @@ const PersonaBuilder = () => {
           <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#004737] to-[#5FFFC1] flex items-center justify-center mx-auto mb-4 shadow-lg">
             <Brain className="h-8 w-8 text-white" />
           </div>
+<<<<<<< HEAD
 <h1 className="font-display text-2xl sm:text-3xl font-bold mb-2 text-[#004737]">
             
           </h1>
+=======
+          <h1 className="font-display text-3xl font-bold mb-2 text-[#004737]">Persona Builder</h1>
+>>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
           <p className="text-gray-700">
             {existingPersona 
               ? "Your persona profile has been created. Add more samples to improve accuracy."
@@ -215,7 +223,12 @@ const PersonaBuilder = () => {
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
+<<<<<<< HEAD
          className="flex items-center justify-center gap-2 sm:gap-4 mb-8 flex-wrap">
+=======
+          className="flex items-center justify-center gap-4 mb-8"
+        >
+>>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
           {["Upload", "Analyze", "Results"].map((label, index) => {
             const stepIndex = index;
             const currentIndex = step === "upload" ? 0 : step === "analyzing" ? 1 : 2;
@@ -250,7 +263,11 @@ const PersonaBuilder = () => {
             {/* File Upload */}
             <div className="bg-white/80 backdrop-blur-sm border border-gray-200 p-6 rounded-2xl shadow-md">
               <h3 className="font-semibold mb-4 text-[#004737]">Upload Files</h3>
+<<<<<<< HEAD
 <label className="flex flex-col items-center justify-center p-4 sm:p-8 border-2 ...">
+=======
+              <label className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl hover:border-[#5FFFC1] transition-colors cursor-pointer">
+>>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
                 <Upload className="h-10 w-10 text-gray-500 mb-3" />
                 <span className="text-sm font-medium text-[#004737]">Drop files here or click to upload</span>
                 <span className="text-xs text-gray-600 mt-1">
@@ -376,7 +393,11 @@ const PersonaBuilder = () => {
               </div>
             </div>
 
+<<<<<<< HEAD
 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+=======
+            <div className="flex gap-4">
+>>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
               <Button
   size="lg"
   className="flex-1 bg-white/80 border-2 border-[#5FFFC1] text-[#004737] hover:bg-[#5FFFC1]/10 font-semibold"

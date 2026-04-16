@@ -19,6 +19,14 @@ const SignUp = () => {
   const { toast } = useToast();
   const { signUp, user } = useAuth();
 
+<<<<<<< HEAD
+=======
+  useEffect(() => {
+    if (user) {
+      navigate("/persona-builder");
+    }
+  }, [user, navigate]);
+>>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -52,11 +60,18 @@ const SignUp = () => {
     }
 
     toast({
+<<<<<<< HEAD
   title: "Account created!",
   description: "Please check your email to confirm your account.",
 });
 
 navigate("/signin"); // 👈 بدل persona-builder
+=======
+      title: "Account created!",
+      description: "Welcome to Twinnify. Let's build your digital twin.",
+    });
+    navigate("/persona-builder");
+>>>>>>> 902d23a5784095ef01c117d491bf6ceaec28113e
   };
 
   return (
