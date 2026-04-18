@@ -1,6 +1,6 @@
 # TWINNY.AI
 
-**Your Digital Twin Platform – Create a NEW Mind**
+**YOUR DIGITAL TWIN PLATFORM - CREATE A NEW MIND**
 
 ---
 
