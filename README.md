@@ -179,4 +179,4 @@ Licensing terms will be defined in future releases.
 
 ---
 
-*TWINNY.AI - Create a NEW Mind.*
+*TWINNY.AI - Create a NEW Mind.*.
