@@ -177,6 +177,7 @@ For inquiries, collaboration, or feedback:
 This project is currently shared for academic, research, and demonstration purposes.
 Licensing terms will be defined in future releases.
 
+
 ---
 
 *TWINNY.AI - Create a NEW Mind.*.
